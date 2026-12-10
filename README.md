@@ -2,7 +2,7 @@
 
 An intelligent resume analysis application built using Python and Streamlit. It analyzes PDF resumes, identifies technical skills, compares resumes with job descriptions, and generates downloadable PDF reports.
 
-## 🚀 Features
+##  Features
 
 - **PDF Resume Upload:** Upload resumes in PDF format.
 - **Text Extraction:** Extract text from uploaded resumes using PyPDF.
@@ -13,7 +13,7 @@ An intelligent resume analysis application built using Python and Streamlit. It 
 - **Job Role Recommendation:** Suggest suitable job roles based on detected skills.
 - **PDF Report Generation:** Download a professional resume analysis report.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Streamlit
@@ -22,7 +22,7 @@ An intelligent resume analysis application built using Python and Streamlit. It 
 - ReportLab
 - Regular Expressions (RegEx)
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 1. Clone the repository:
 
@@ -50,7 +50,7 @@ An intelligent resume analysis application built using Python and Streamlit. It 
 
 5. Open the local URL displayed in your terminal.
 
-## 📊 How It Works
+##  How It Works
 
 1. Upload a PDF resume.
 2. Extract resume text.
@@ -60,17 +60,17 @@ An intelligent resume analysis application built using Python and Streamlit. It 
 6. Identify matched and missing skills.
 7. Generate and download the PDF analysis report.
 
-## 🎯 Project Objective
+##  Project Objective
 
 The objective of this project is to simplify resume evaluation and help job seekers understand how their skills align with job requirements.
 
-## 👩‍💻 Developed By
+##  Developed By
 
 **Shreya Hande**
 
 Computer Engineering Student
 
-## 📌 Future Enhancements
+##  Future Enhancements
 
 - Machine Learning-based resume classification.
 - More job role recommendations.

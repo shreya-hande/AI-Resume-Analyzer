@@ -80,3 +80,36 @@ Computer Engineering Student
 ---
 
 *This project is developed for educational and learning purposes. Similarity scores are text-based estimates and do not guarantee job suitability.*
+
+
+## 📸 Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Resume Analysis
+![Resume Analysis](screenshots/resume%20analysis.png)
+
+### 3. Compare Job Description
+![Compare Job Description](screenshots/compare%20job%20description.png)
+
+### 4. Job Matching
+![Job Matching](screenshots/job%20matching.png)
+
+### 5. Job Matching - Detailed Results
+![Job Matching Detailed Results](screenshots/job%20matching%20(2).png)
+
+### 6. Job Matching - Additional Results
+![Job Matching Additional Results](screenshots/job%20matching%20(3).png)
+
+### 7. Resume Similarity Score
+![Similarity Score](screenshots/similarity.png)
+
+### 8. Skill Gap Analysis
+![Skill Gap Analysis](screenshots/skill%20gap.png)
+
+### 9. Improvement Suggestions
+![Improvement Suggestions](screenshots/suggestion.png)
+
+### 10. About Project
+![About Project](screenshots/about%20project.png)
